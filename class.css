@@ -1,0 +1,162 @@
+/* .box-a {
+    position: relative;
+    background-color: rgb(133, 179, 181);
+    width: 100vw;
+    height: 20vw;
+    margin-bottom: 10%;
+    margin-top: 0;
+
+}
+
+.box-b {
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    width: 100vw;
+    height: 20vw;
+    top: 100vmax;
+} */
+
+    @media screen and (min-width: 100px) and (max-width: 330px) {
+    /* Este estilo solo se aplica a iPads y tablets similares */
+    .box-b, .box-p {
+    width: 0;
+    height: 0;
+    }
+    
+}
+
+
+
+.img1 {
+    border-radius: 100%;
+}
+
+.imgp {
+    background-color: rgb(192, 192, 192);
+    border-radius: 100%;
+    width: 12rem;
+    height: 12rem;
+    margin: 5% auto;
+    margin-bottom: 0;
+    display: grid;
+    place-items: center;
+    
+}
+
+.box-w {
+    position: relative;
+    margin: auto;
+    background-color: rgb(39, 99, 100);
+    height: 3em;
+    width: 22em;
+    border-bottom-left-radius: 1em;
+    border-top-left-radius: 1em;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.box-w:hover {
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+.h3w {
+    letter-spacing: 0.1em;
+    position: absolute;
+    bottom: 0.1em;
+    right: 2.3em;
+    display: inline-block;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: oswald-medium;
+    font-size: 2em;
+    color: white;
+
+}
+
+.icon1 {
+    margin-left: 2em;
+    margin-top: 0.4em;
+    margin-right: 3.5em;
+
+}
+
+.box-l {
+    position: relative;
+    margin: auto;
+    margin-top: 1.5em;
+    background-color: rgb(39, 99, 100);
+    height: 3em;
+    width: 22em;
+    border-bottom-left-radius: 1em;
+    border-top-left-radius: 1em;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.box-l:hover {
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+.h3l {
+    letter-spacing: 0.1em;
+    position: absolute;
+    bottom: 0.1em;
+    right: 2.5em;
+    display: inline-block;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: oswald-medium;
+    font-size: 2em;
+    color: white;
+
+}
+
+.icon2 {
+    margin-left: 2em;
+    margin-top: 0.4em;
+    margin-right: 3.5em;
+
+}
+
+.box-g {
+    position: relative;
+    margin: auto;
+    margin-top: 1.5em;
+    background-color: rgb(39, 99, 100);
+    height: 3em;
+    width: 22em;
+    border-bottom-left-radius: 1em;
+    border-top-left-radius: 1em;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.box-g:hover {
+    transform: scale(1.1);
+    transition: 0.2s ease-in-out;
+}
+
+.h3g {
+    letter-spacing: 0.1em;
+    position: absolute;
+    bottom: 0.1em;
+    right: 3.2em;
+    display: inline-block;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-family: oswald-medium;
+    font-size: 2em;
+    color: white;
+
+}
+
+.icon3 {
+    margin-left: 2em;
+    margin-top: 0.4em;
+    margin-right: 3.5em;
+
+}
+
+

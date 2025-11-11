@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=2.0, minimum-scale=1.0">
+        <meta property="og:title" content="Sara ortiz. Ejecutiva de negocios">
+        <meta property="og:description" content="Te dejo mis enlaces!">
+        <meta property="og:image" content="https://photos.app.goo.gl/xHhsSQqUPxSY8i8b9">
+        <meta property="og:url" content="https://vittless-web.github.io/Sara-Ortiz.github.io/">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Vittles-web">
+        <meta property="og:locale" content="es_ES">
+        <title>Vittles.com</title>
+        <link rel="icon" href="img/Favicon.svg">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="fonts.css">
+        <link rel="stylesheet" href="class.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    </head>
+
+    <body>
+
+        <div class="box-a">
+            <div class="box-b"></div>
+        </div>
+
+        <div class="imgp">
+            <img class="img1" src="img/img1.jpeg" alt="Sara Ortiz" width="90%">  
+        </div>
+
+        <h1>Sara Ortiz</h1>
+
+        <div class="box-w">
+            <img class="icon1" src="img/whatsapp.svg" alt="whatsapp icon" width="10%">
+            <h3 class="h3w">Whatsapp</h3>
+            <a href="https://wa.me/595983800678" style="display: none;">Este enlace no se verá</a>
+        </div>
+
+        <div class="box-l">
+            <img class="icon2" src="img/linkedin.png" alt="linkedin icon" width="10%">
+            <h3 class="h3l">Linkedin</h3>
+            <a href="https://linkedin.com/in/sara-liliana-ortiz-cantero-741a7a25b" style="display: none;">Este enlace no se verá</a>
+        </div>
+
+                <div class="box-g">
+            <img class="icon3" src="img/email.png" alt="email icon" width="10%">
+            <h3 class="h3g">Gmail</h3>
+            <a href="mailto:sara.cantero@totvs.com.br" style="display: none;">hi<a>
+        </div>
+
+
+    <script>
+        $(".box-w").click(function() {
+  window.location = $(this).find("a").attr("href"); 
+  return false;
+});
+    </script>
+
+    <script>
+        $(".box-l").click(function() {
+  window.location = $(this).find("a").attr("href"); 
+  return false;
+});
+    </script>
+
+    <script>
+        $(".box-g").click(function() {
+  window.location = $(this).find("a").attr("href"); 
+  return false;
+});
+    </script>
+
+
+    </body>
+
+
+</html>
